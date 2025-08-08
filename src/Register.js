@@ -177,7 +177,7 @@ const styles = StyleSheet.create({
     color: '#FFFFFF',
     fontSize: scale(18),
     fontWeight: 'bold',
-    fontFamily: 'Inter',  
+    fontFamily: 'Inter',   
   },
 });
 
