@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "590754426056",
+    "project_id": "rnfirebase-c2238",
+    "storage_bucket": "rnfirebase-c2238.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:590754426056:android:b0e3dac6dbce055e5589fd",
+        "android_client_info": {
+          "package_name": "com.calculator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoVY7VqmWRHb6YIU_HRv3360OD24yIwMA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
