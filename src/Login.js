@@ -90,7 +90,7 @@ Text:{
     justifyContent: 'center',
     alignItems: 'center',
     marginTop:verticalScale(56),
-  },
+  }, 
   buttonText: {
     color: '#FFFFFF',
     fontSize: 18,
